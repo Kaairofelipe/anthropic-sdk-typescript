@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.78.1 (2026-02-22)
+
+Full Changelog: [sdk-v0.78.0...sdk-v0.78.1](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v0.78.0...sdk-v0.78.1)
+
+### Bug Fixes
+
+* **internal:** skip tests that depend on mock server ([07417e5](https://github.com/anthropics/anthropic-sdk-typescript/commit/07417e521b35b01670cb0334aa3f23e77ba38cbc))
+
 ## 0.78.0 (2026-02-19)
 
 Full Changelog: [sdk-v0.77.0...sdk-v0.78.0](https://github.com/anthropics/anthropic-sdk-typescript/compare/sdk-v0.77.0...sdk-v0.78.0)
